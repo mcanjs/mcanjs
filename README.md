@@ -30,7 +30,7 @@
 <table width="100%">
   <tr>
     <td valign="top" width="100%">
-      <h4>📱 Fitrackr</h4>
+      <h4>📱 <a href="https://fitrackr.app" target="_blank">Fitrackr</a></h4>
       <p>An AI-powered modern fitness and macro tracking platform designed to eliminate manual diet data entry. Engineered with a robust backend architecture using Nest.js, TypeScript, and Prisma Client. It utilizes a highly scalable task queue mechanism via BullMQ and Redis to process intense asynchronous media pipelines, featuring a <b>Snap to Macro MVP</b> driven by Gemini 2.5 Flash for computer vision analysis of food images, backed by Cloudflare R2 storage containers.</p>
       <code>React Native</code> <code>Nest.js</code> <code>Go</code> <code>TypeScript</code> <code>Gemini AI</code> <code>Redis</code> <code>BullMQ</code> <code>Cloudflare R2</code> <code>Socket.io</code> <code>Docker</code>
     </td>
