@@ -18,7 +18,7 @@
   </a>
 </p>
 
-### Client-side Language and Tools:
+### Languages and Tools:
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=go,nodejs,nestjs,docker,nginx,rabbitmq,aws,cloudflare,gcp,unity,ts,js,react,nextjs,vue,tailwind" />
